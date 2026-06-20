@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;       
+    background-color: #6d706f; 
+}
+
+.calculadora {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    
+   
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); 
+}
+.botoes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;                            
+    margin-bottom: 20px;                   
+}
+button[onclick="Limpar()"] {
+    background-color: red;
+}
+button[onclick="Limpar()"]:hover {
+    background-color: rgb(216, 21, 21);
+}
+button {
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor:pointer;
+}
+button:hover {
+    background: #2e6ba5;
+}
+input {
+    width: 87%;          
+    max-width: 200px;    
+    padding: 10px;       
+    display: block;       
+    text-align: center;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+}
+h1, h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
